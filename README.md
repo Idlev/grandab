@@ -1,4 +1,4 @@
-# grandab
+# GRANDAB
 High-level model of GRANDAB (AB=3) for Catapult HLS
 
 This design is associated with the upcoming publication:
